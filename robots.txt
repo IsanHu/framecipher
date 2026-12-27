@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://framecipher.1318studio.com/sitemap.xml
