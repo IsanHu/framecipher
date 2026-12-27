@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>帧匣</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fafaf6;
+      --brand: #196048;
+      --type: #1c3028;
+      --muted: #5d6a62;
+      --rule: #c3a468;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #101d19;
+        --brand: #a3dec1;
+        --type: #f3f6ee;
+        --muted: #a2baac;
+        --rule: #bd9a5c;
+      }
+    }
+    body {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 2rem 6%;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      background: var(--paper);
+      color: var(--type);
+      text-align: center;
+      font: 1rem/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", system-ui, sans-serif;
+    }
+    h1 {
+      font: 600 2.25rem/1.25 "Songti SC", "Noto Serif CJK SC", serif;
+      color: var(--brand);
+      margin: 0;
+      letter-spacing: .12em;
+      text-indent: .12em;
+    }
+    h1::after {
+      content: "";
+      display: block;
+      margin: 1.25rem auto 1.5rem;
+      background: var(--rule);
+      width: 2rem;
+      height: 2px;
+    }
+    p { margin: 0; font-weight: 500; font-size: 1.125rem; text-wrap: balance; }
+    p + p { margin-top: .5rem; color: var(--muted); font-weight: 400; font-size: .9375rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>帧匣</h1>
+    <p>请返回帧匣继续操作。</p>
+    <p>如未完成授权，请在应用内重新登录。</p>
+  </main>
+</body>
+</html>
